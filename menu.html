@@ -1,82 +1,23 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#292824">
-<title>منوی دیجیتال رستوران هامور | PARSA STUDIO</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10120f"><meta name="description" content="نمونه نمایشی منوی دیجیتال طراحی‌شده توسط PARSA STUDIO"><title>نمونه منوی دیجیتال | PARSA STUDIO</title>
 <style>
-:root{--bg:#292824;--cream:#fffced;--brown:#713b20;--orange:#dc7900;--muted:#9a7259}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:linear-gradient(180deg,#55534d 0,#35342f 48%,#171715 100%);color:var(--brown);font-family:Vazirmatn,sans-serif;min-height:100vh;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.65;background-image:radial-gradient(2px 2px at 12% 18%,#fff 98%,transparent),radial-gradient(3px 3px at 72% 12%,#fff 98%,transparent),radial-gradient(2px 2px at 88% 40%,#fff 98%,transparent),radial-gradient(2px 2px at 30% 58%,#fff 98%,transparent),radial-gradient(3px 3px at 60% 75%,#fff 98%,transparent),radial-gradient(2px 2px at 8% 85%,#fff 98%,transparent);background-size:230px 260px;animation:snow 16s linear infinite}
-@keyframes snow{to{background-position:0 260px}}
-.wrap{width:min(100% - 28px,690px);margin:auto;position:relative;z-index:1}
-.hero{text-align:center;padding:72px 12px 46px;min-height:460px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white}
-.wreath{width:178px;height:178px;border:5px solid #c47b20;border-radius:50%;display:grid;place-items:center;position:relative;margin:0 auto 24px;box-shadow:0 0 0 3px #8f521b,0 0 20px #e6a33d,inset 0 0 20px #0005;background:radial-gradient(circle,#55534f 55%,#3f3d38)}
-.wreath:before{content:"";position:absolute;inset:-12px;border:5px dotted #e8d7b6;border-radius:50%;filter:drop-shadow(0 2px 2px #fff)}
-.wreath:after{content:"✦";position:absolute;right:-15px;top:8px;color:#ffe0a0;font-size:23px;text-shadow:0 0 10px #ffc45a}
-.initial{font-size:48px;font-weight:800;color:#fff}
-.hero h1{font-size:34px;margin:0;color:#873d1b;text-shadow:0 2px 8px #f4a54b33}
-.hero p{margin:8px 0 0;color:#9b4b22;font-size:17px;font-weight:600}
-.snow-cap{height:13px;background:linear-gradient(180deg,#fff 0,#e6e2d7 55%,transparent 100%);border-radius:50% 50% 0 0;position:relative;margin-bottom:-2px;filter:drop-shadow(0 2px 2px #ffffff66)}
-.about{background:var(--cream);border-radius:25px;padding:18px 22px;margin:0 0 26px;box-shadow:0 8px 24px #0002;position:relative}
-.about h2{margin:0;font-size:23px;color:#743b20}
-.about p{margin:4px 0 0;color:#9b765e;font-size:14px}
-.categories{display:flex;gap:14px;align-items:center;overflow-x:auto;background:#fff;border-radius:42px;padding:15px 16px;margin:0 0 27px;scrollbar-width:none;box-shadow:0 6px 20px #0002}
-.categories::-webkit-scrollbar{display:none}
-.categories a{white-space:nowrap;text-decoration:none;color:#a45a2a;font-weight:700;padding:8px 17px;border:2px solid transparent;border-radius:30px}
-.categories a.active,.categories a:focus{border-color:#b65b1c;color:#8e421c}
-.search{border:0;background:transparent;color:#b78a69;font-size:24px;padding:0 5px}
-.section-title{color:#fff;font-size:21px;margin:22px 5px 13px}
-.menu-item{background:#fff;border-radius:31px;min-height:190px;padding:18px 20px;display:flex;align-items:stretch;gap:16px;margin-bottom:20px;box-shadow:0 7px 20px #0002;position:relative}
-.product-photo{width:clamp(112px,27vw,164px);min-height:154px;border-radius:23px;object-fit:cover;flex-shrink:0;background:#e6d3bc}
-.info{flex:1;display:flex;flex-direction:column;min-width:0}
-.info h3{margin:0;color:#713b20;font-size:20px;font-weight:800}
-.info p{font-size:12px;color:#9a806f;margin:6px 0}
-.price-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px}
-.price{font-size:23px;color:#c87509;font-weight:900;white-space:nowrap}
-.add{width:58px;height:58px;border:0;border-radius:50%;background:#df8000;color:white;font-size:34px;line-height:1;box-shadow:0 5px 12px #dc790044;cursor:pointer;flex-shrink:0}
-.add:active{transform:scale(.94)}
-.count{font-size:12px;color:#8c674e;margin-top:3px}
-.footer{text-align:center;color:#e6d8c8;padding:22px 12px 38px;font-size:12px}
-.footer strong{color:#ffb34e}
-.cart{position:fixed;bottom:15px;left:15px;z-index:10;background:#df8000;color:#fff;border:0;border-radius:30px;padding:12px 18px;font:700 14px Vazirmatn;box-shadow:0 5px 18px #0005}
-.demo{display:inline-block;margin-top:9px;font-size:10px;color:#ffe4bd;background:#ffffff20;padding:4px 10px;border-radius:20px}
-@media(min-width:600px){.hero{min-height:500px}.menu-item{min-height:205px}.product-photo{min-height:169px}}
-</style>
-</head>
-<body>
-<header class="hero wrap">
-  <div class="wreath"><span class="initial">ه</span></div>
-  <h1>رستوران هامور</h1>
-  <p>طعم اصیل غذا، تجربه‌ای به‌یادماندنی</p>
-  <span class="demo">نمونه نمایشی منوی دیجیتال</span>
-</header>
-<main class="wrap">
-  <div class="snow-cap"></div>
-  <section class="about">
-    <h2>درباره رستوران هامور</h2>
-    <p>با ما، طعم غذاهای تازه و خوشمزه را تجربه کنید.</p>
-  </section>
-  <nav class="categories" aria-label="دسته‌بندی منو"><a class="active" href="#irani">غذاهای ایرانی</a><a href="#grill">کباب و گریل</a><a href="#fastfood">فست‌فود</a><a href="#drink">نوشیدنی</a><a href="#dessert">دسر</a></nav>
-  <section id="irani"><h2 class="section-title">غذاهای ایرانی</h2>
-  <article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=85" alt="چلوکباب"><div class="info"><h3>چلوکباب کوبیده</h3><p>دو سیخ کباب تازه، برنج ایرانی و گوجه کبابی</p><div class="price-row"><strong class="price">۴۸۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('چلوکباب کوبیده')">+</button></div><small class="count" id="count-چلوکباب کوبیده"></small></div></article>
-  <article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=500&q=85" alt="زرشک پلو"><div class="info"><h3>زرشک‌پلو با مرغ</h3><p>مرغ زعفرانی با برنج ایرانی و زرشک</p><div class="price-row"><strong class="price">۴۲۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('زرشک‌پلو با مرغ')">+</button></div><small class="count" id="count-زرشک‌پلو با مرغ"></small></div></article>
-  <article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=85" alt="خورشت"><div class="info"><h3>خورشت قیمه</h3><p>خورشت جاافتاده با سیب‌زمینی و برنج</p><div class="price-row"><strong class="price">۳۶۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('خورشت قیمه')">+</button></div><small class="count" id="count-خورشت قیمه"></small></div></article></section>
-  <section id="grill"><h2 class="section-title">کباب و گریل</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=500&q=85" alt="جوجه کباب"><div class="info"><h3>جوجه‌کباب زعفرانی</h3><p>جوجه مزه‌دارشده با زعفران و دورچین</p><div class="price-row"><strong class="price">۴۵۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('جوجه‌کباب زعفرانی')">+</button></div><small class="count" id="count-جوجه‌کباب زعفرانی"></small></div></article></section>
-  <section id="fastfood"><h2 class="section-title">فست‌فود</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=85" alt="برگر"><div class="info"><h3>برگر مخصوص</h3><p>برگر گوشت، پنیر و سس مخصوص</p><div class="price-row"><strong class="price">۳۹۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('برگر مخصوص')">+</button></div><small class="count" id="count-برگر مخصوص"></small></div></article><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=500&q=85" alt="پیتزا"><div class="info"><h3>پیتزا مخصوص</h3><p>پنیر، قارچ، گوشت و سبزیجات</p><div class="price-row"><strong class="price">۵۲۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('پیتزا مخصوص')">+</button></div><small class="count" id="count-پیتزا مخصوص"></small></div></article></section>
-  <section id="drink"><h2 class="section-title">نوشیدنی</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=500&q=85" alt="لیموناد"><div class="info"><h3>لیموناد تازه</h3><p>لیموترش تازه، نعناع و یخ</p><div class="price-row"><strong class="price">۱۲۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('لیموناد تازه')">+</button></div><small class="count" id="count-لیموناد تازه"></small></div></article></section>
-  <section id="dessert"><h2 class="section-title">دسر</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=85" alt="کیک شکلاتی"><div class="info"><h3>کیک شکلاتی</h3><p>دسر شکلاتی تازه و خوش‌طعم</p><div class="price-row"><strong class="price">۱۸۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('کیک شکلاتی')">+</button></div><small class="count" id="count-کیک شکلاتی"></small></div></article></section>
-  <footer class="footer">نام غذاها و قیمت‌های این صفحه صرفاً نمونه نمایشی هستند.<br><strong>تولیدی از گروه پارسا استودیو</strong></footer>
-</main>
-<button class="cart" id="cart" hidden>سبد انتخاب‌ها: ۰</button>
-<script>
-const selected={};let total=0;
-function addItem(name){selected[name]=(selected[name]||0)+1;total++;const el=document.getElementById('count-'+name);if(el)el.textContent='تعداد انتخاب‌شده: '+selected[name];const cart=document.getElementById('cart');cart.hidden=false;cart.textContent='سبد انتخاب‌ها: '+total;}
-</script>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:#10120f;color:#f4f1e8;font-family:Tahoma,Arial,sans-serif}.wrap{width:min(720px,calc(100% - 28px));margin:auto}.head{padding:38px 0 25px;border-bottom:1px solid #ffffff25;text-align:center}.brand{font:900 12px Arial;letter-spacing:2px;color:#d7ff48;direction:ltr}.head h1{font-size:35px;margin:18px 0 8px}.head p{font-size:13px;color:#aeb2a4;line-height:2}.sample{display:inline-block;margin-top:8px;color:#ff8258;font-size:10px;border:1px solid #ff825866;padding:7px 12px}.nav{position:sticky;top:0;z-index:4;display:flex;gap:8px;overflow-x:auto;padding:14px 0;background:#10120fee;scrollbar-width:none}.nav a{white-space:nowrap;padding:11px 15px;border:1px solid #ffffff30;color:#d5d8ca;font-size:12px}.nav a:first-child{background:#d7ff48;color:#15170f;border-color:#d7ff48}.intro{padding:24px 0 12px}.intro h2{font-size:20px;margin:0 0 8px}.intro p{font-size:12px;color:#aeb2a4;line-height:2;margin:0}.section{padding:20px 0 10px}.section-title{font-size:20px;margin:0 0 14px;padding-right:12px;border-right:3px solid #d7ff48}.item{display:grid;grid-template-columns:104px 1fr;gap:15px;align-items:center;background:#191d17;border:1px solid #ffffff1c;margin-bottom:12px;padding:12px}.food-art{height:100px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#e9b46b,#a64f29 46%,#3b261e 72%);font-size:40px}.food-art.green{background:radial-gradient(circle,#d2d88d,#58713c 55%,#23301e 75%)}.food-art.red{background:radial-gradient(circle,#f3bd82,#bd593b 50%,#44251d 75%)}.food-art.yellow{background:radial-gradient(circle,#f4d28b,#c28a37 52%,#48331c 75%)}.info h3{font-size:15px;margin:0 0 7px}.info p{font-size:11px;color:#aeb2a4;line-height:1.9;margin:0 0 12px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.price{color:#d7ff48;font-weight:800;font-size:13px}.add{border:0;background:#ff8258;color:#161912;width:34px;height:34px;font-size:23px;font-weight:700;cursor:pointer}.count{font-size:10px;color:#d7ff48;margin-top:6px;min-height:12px}.basket{position:sticky;bottom:12px;background:#d7ff48;color:#15170f;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:800;margin:20px 0;box-shadow:0 10px 35px #0008}.foot{text-align:center;border-top:1px solid #ffffff25;padding:25px 0 35px;color:#8f9486;font-size:11px;line-height:2}.foot b{color:#d7ff48}@media(max-width:430px){.head h1{font-size:29px}.item{grid-template-columns:86px 1fr;gap:11px;padding:9px}.food-art{height:88px}.info h3{font-size:13px}.price{font-size:12px}}
+</style></head>
+<body><main class="wrap"><header class="head"><div class="brand">PARSA STUDIO / DIGITAL MENU</div><h1>منوی دیجیتال</h1><p>یک تجربه ساده، مرتب و سریع برای مشاهده منو<br>طراحی‌شده برای نمایش روی تلفن همراه</p><span class="sample">نمونه نمایشی — نام و قیمت‌ها فرضی هستند</span></header>
+<nav class="nav"><a href="#special">پیشنهاد ویژه</a><a href="#iranian">غذاهای اصلی</a><a href="#grill">گریل</a><a href="#drinks">نوشیدنی</a><a href="#dessert">دسر</a></nav>
+<section class="intro"><h2>انتخابی برای هر سلیقه</h2><p>در این نمونه، دسته‌بندی‌ها، توضیحات و قیمت‌ها به شکلی خوانا کنار هم قرار گرفته‌اند. محتوای واقعی هر کسب‌وکار می‌تواند جایگزین این موارد شود.</p></section>
+<section class="section" id="special"><h2 class="section-title">پیشنهاد ویژه</h2>
+<article class="item"><div class="food-art red">✦</div><div class="info"><h3>بشقاب ویژه سرآشپز</h3><p>ترکیبی از طعم‌های منتخب با دورچین تازه</p><div class="row"><strong class="price">۴۸۰٬۰۰۰ تومان</strong><button class="add" onclick="add('بشقاب ویژه سرآشپز')">+</button></div><div class="count" id="c-بشقاب ویژه سرآشپز"></div></div></article></section>
+<section class="section" id="iranian"><h2 class="section-title">غذاهای اصلی</h2>
+<article class="item"><div class="food-art">✦</div><div class="info"><h3>چلوکباب مخصوص</h3><p>کباب تازه، برنج ایرانی و گوجه کبابی</p><div class="row"><strong class="price">۴۵۰٬۰۰۰ تومان</strong><button class="add" onclick="add('چلوکباب مخصوص')">+</button></div><div class="count" id="c-چلوکباب مخصوص"></div></div></article>
+<article class="item"><div class="food-art yellow">✦</div><div class="info"><h3>زرشک‌پلو با مرغ</h3><p>مرغ زعفرانی همراه برنج و زرشک</p><div class="row"><strong class="price">۳۹۰٬۰۰۰ تومان</strong><button class="add" onclick="add('زرشک‌پلو با مرغ')">+</button></div><div class="count" id="c-زرشک‌پلو با مرغ"></div></div></article></section>
+<section class="section" id="grill"><h2 class="section-title">گریل</h2>
+<article class="item"><div class="food-art red">✦</div><div class="info"><h3>جوجه زعفرانی</h3><p>جوجه مزه‌دارشده با زعفران و دورچین</p><div class="row"><strong class="price">۳۷۰٬۰۰۰ تومان</strong><button class="add" onclick="add('جوجه زعفرانی')">+</button></div><div class="count" id="c-جوجه زعفرانی"></div></div></article></section>
+<section class="section" id="drinks"><h2 class="section-title">نوشیدنی</h2>
+<article class="item"><div class="food-art green">✦</div><div class="info"><h3>لیموناد تازه</h3><p>لیموترش تازه، نعناع و یخ</p><div class="row"><strong class="price">۹۵٬۰۰۰ تومان</strong><button class="add" onclick="add('لیموناد تازه')">+</button></div><div class="count" id="c-لیموناد تازه"></div></div></article></section>
+<section class="section" id="dessert"><h2 class="section-title">دسر</h2>
+<article class="item"><div class="food-art yellow">✦</div><div class="info"><h3>دسر شکلاتی</h3><p>دسر تازه با طعم شکلات</p><div class="row"><strong class="price">۱۴۰٬۰۰۰ تومان</strong><button class="add" onclick="add('دسر شکلاتی')">+</button></div><div class="count" id="c-دسر شکلاتی"></div></div></article></section>
+<div class="basket"><span>تعداد انتخاب‌ها</span><strong id="total">۰</strong></div><footer class="foot">این صفحه صرفاً نمونه طراحی است و سفارش واقعی ثبت نمی‌کند.<br><b>PARSA STUDIO</b> — تولیدی از گروه پارسا استودیو</footer></main>
+<script>const counts={};let total=0;function add(name){counts[name]=(counts[name]||0)+1;total++;document.getElementById('c-'+name).textContent='تعداد انتخاب‌شده: '+counts[name];document.getElementById('total').textContent=total.toLocaleString('fa-IR')}</script>
 </body></html>
