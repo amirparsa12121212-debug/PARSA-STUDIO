@@ -1,14 +1,109 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102a2a">
-<title>منوی دیجیتال | نمونه PARSA STUDIO</title>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#292824">
+<title>منوی دیجیتال کافه هامور | PARSA STUDIO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f3f5f0;color:#182a28;font-family:Vazirmatn,sans-serif}.hero{padding:42px 22px 34px;background:radial-gradient(circle at 85% 0,#286c60,#102a2a 62%);color:#fff;border-radius:0 0 30px 30px}.wrap{max-width:760px;margin:auto}.tag{color:#8ce5cf;font-size:12px}.hero h1{font-size:34px;margin:12px 0 6px}.hero p{color:#c4d8d1;font-size:13px}.chips{display:flex;gap:8px;overflow:auto;padding:20px 4px}.chips a{white-space:nowrap;background:#fff;border:1px solid #dfe8e1;border-radius:30px;padding:9px 16px;font-size:12px;color:#29443e;text-decoration:none}.section{padding:8px 20px 22px}.section h2{font-size:19px}.item{display:flex;align-items:center;gap:13px;padding:14px 0;border-bottom:1px solid #e1e8e2}.pic{width:72px;height:72px;border-radius:16px;background:linear-gradient(145deg,#e7b77e,#a95a37);display:grid;place-items:center;font-size:30px;flex-shrink:0}.item:nth-child(3) .pic{background:linear-gradient(145deg,#d9e8a9,#79965c)}.item:nth-child(4) .pic{background:linear-gradient(145deg,#e9c4a4,#a75c3d)}.details{flex:1}.details b{display:block;font-size:14px}.details small{display:block;color:#71817a;font-size:11px;margin-top:5px}.price{font-size:12px;font-weight:800;color:#176b5d;white-space:nowrap}.foot{text-align:center;color:#71817a;font-size:11px;padding:22px}.foot b{color:#176b5d}
-</style></head>
-<body><header class="hero"><div class="wrap"><span class="tag">DIGITAL MENU · PARSA STUDIO DEMO</span><h1>منوی رستوران نمونه</h1><p>یک نمونه نمایشی از منوی آنلاین؛ قابل مشاهده با اسکن QR کد</p></div></header>
-<main class="wrap"><nav class="chips"><a href="#main">غذاهای اصلی</a><a href="#pizza">پیتزا</a><a href="#drinks">نوشیدنی</a></nav>
-<section class="section" id="main"><h2>غذاهای پیشنهادی</h2><div class="item"><div class="pic">🍔</div><div class="details"><b>برگر مخصوص سرآشپز</b><small>گوشت تازه، پنیر، کاهو و سس مخصوص</small></div><strong class="price">۲۸۰٬۰۰۰ تومان</strong></div><div class="item" id="pizza"><div class="pic">🍕</div><div class="details"><b>پیتزای سبزیجات</b><small>پنیر موزارلا، سبزیجات تازه و سس گوجه</small></div><strong class="price">۲۴۰٬۰۰۰ تومان</strong></div><div class="item"><div class="pic">🍗</div><div class="details"><b>مرغ گریل</b><small>مرغ مزه‌دارشده همراه دورچین</small></div><strong class="price">۳۱۰٬۰۰۰ تومان</strong></div></section>
-<section class="section" id="drinks"><h2>نوشیدنی‌ها</h2><div class="item"><div class="pic">🥤</div><div class="details"><b>لیموناد تازه</b><small>ترش و خنک، تهیه‌شده در روز</small></div><strong class="price">۸۵٬۰۰۰ تومان</strong></div><div class="item"><div class="pic">☕</div><div class="details"><b>قهوه سرد</b><small>قهوه و شیر خنک</small></div><strong class="price">۱۲۰٬۰۰۰ تومان</strong></div></section>
-<footer class="foot">این منو صرفاً نمونه نمایشی است.<br><b>طراحی منوی دیجیتال با QR کد · PARSA STUDIO</b></footer></main></body></html>
+:root{--bg:#292824;--cream:#fffced;--brown:#713b20;--orange:#dc7900;--muted:#9a7259}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#55534d 0,#35342f 48%,#171715 100%);color:var(--brown);font-family:Vazirmatn,sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.65;background-image:radial-gradient(2px 2px at 12% 18%,#fff 98%,transparent),radial-gradient(3px 3px at 72% 12%,#fff 98%,transparent),radial-gradient(2px 2px at 88% 40%,#fff 98%,transparent),radial-gradient(2px 2px at 30% 58%,#fff 98%,transparent),radial-gradient(3px 3px at 60% 75%,#fff 98%,transparent),radial-gradient(2px 2px at 8% 85%,#fff 98%,transparent);background-size:230px 260px;animation:snow 16s linear infinite}
+@keyframes snow{to{background-position:0 260px}}
+.wrap{width:min(100% - 28px,690px);margin:auto;position:relative;z-index:1}
+.hero{text-align:center;padding:72px 12px 46px;min-height:460px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white}
+.wreath{width:178px;height:178px;border:5px solid #c47b20;border-radius:50%;display:grid;place-items:center;position:relative;margin:0 auto 24px;box-shadow:0 0 0 3px #8f521b,0 0 20px #e6a33d,inset 0 0 20px #0005;background:radial-gradient(circle,#55534f 55%,#3f3d38)}
+.wreath:before{content:"";position:absolute;inset:-12px;border:5px dotted #e8d7b6;border-radius:50%;filter:drop-shadow(0 2px 2px #fff)}
+.wreath:after{content:"✦";position:absolute;right:-15px;top:8px;color:#ffe0a0;font-size:23px;text-shadow:0 0 10px #ffc45a}
+.initial{font-size:48px;font-weight:800;color:#fff}
+.hero h1{font-size:34px;margin:0;color:#873d1b;text-shadow:0 2px 8px #f4a54b33}
+.hero p{margin:8px 0 0;color:#9b4b22;font-size:17px;font-weight:600}
+.snow-cap{height:13px;background:linear-gradient(180deg,#fff 0,#e6e2d7 55%,transparent 100%);border-radius:50% 50% 0 0;position:relative;margin-bottom:-2px;filter:drop-shadow(0 2px 2px #ffffff66)}
+.about{background:var(--cream);border-radius:25px;padding:18px 22px;margin:0 0 26px;box-shadow:0 8px 24px #0002;position:relative}
+.about h2{margin:0;font-size:23px;color:#743b20}
+.about p{margin:4px 0 0;color:#9b765e;font-size:14px}
+.categories{display:flex;gap:14px;align-items:center;overflow-x:auto;background:#fff;border-radius:42px;padding:15px 16px;margin:0 0 27px;scrollbar-width:none;box-shadow:0 6px 20px #0002}
+.categories::-webkit-scrollbar{display:none}
+.categories a{white-space:nowrap;text-decoration:none;color:#a45a2a;font-weight:700;padding:8px 17px;border:2px solid transparent;border-radius:30px}
+.categories a.active,.categories a:focus{border-color:#b65b1c;color:#8e421c}
+.search{border:0;background:transparent;color:#b78a69;font-size:24px;padding:0 5px}
+.section-title{color:#fff;font-size:21px;margin:22px 5px 13px}
+.menu-item{background:#fff;border-radius:31px;min-height:190px;padding:18px 20px;display:flex;align-items:stretch;gap:16px;margin-bottom:20px;box-shadow:0 7px 20px #0002;position:relative}
+.product-photo{width:clamp(112px,27vw,164px);min-height:154px;border-radius:23px;object-fit:cover;flex-shrink:0;background:#e6d3bc}
+.info{flex:1;display:flex;flex-direction:column;min-width:0}
+.info h3{margin:0;color:#713b20;font-size:20px;font-weight:800}
+.info p{font-size:12px;color:#9a806f;margin:6px 0}
+.price-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px}
+.price{font-size:23px;color:#c87509;font-weight:900;white-space:nowrap}
+.add{width:58px;height:58px;border:0;border-radius:50%;background:#df8000;color:white;font-size:34px;line-height:1;box-shadow:0 5px 12px #dc790044;cursor:pointer;flex-shrink:0}
+.add:active{transform:scale(.94)}
+.count{font-size:12px;color:#8c674e;margin-top:3px}
+.footer{text-align:center;color:#e6d8c8;padding:22px 12px 38px;font-size:12px}
+.footer strong{color:#ffb34e}
+.cart{position:fixed;bottom:15px;left:15px;z-index:10;background:#df8000;color:#fff;border:0;border-radius:30px;padding:12px 18px;font:700 14px Vazirmatn;box-shadow:0 5px 18px #0005}
+.demo{display:inline-block;margin-top:9px;font-size:10px;color:#ffe4bd;background:#ffffff20;padding:4px 10px;border-radius:20px}
+@media(min-width:600px){.hero{min-height:500px}.menu-item{min-height:205px}.product-photo{min-height:169px}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <div class="wreath"><span class="initial">ک</span></div>
+  <h1>کافه هامور</h1>
+  <p>تجربه لذت‌بخش طعم‌ها</p>
+  <span class="demo">نمونه نمایشی منوی دیجیتال</span>
+</header>
+<main class="wrap">
+  <div class="snow-cap"></div>
+  <section class="about">
+    <h2>درباره کافه هامور</h2>
+    <p>برای اطلاعات تماس و موقعیت، این بخش را انتخاب کنید.</p>
+  </section>
+  <nav class="categories" aria-label="دسته‌بندی منو">
+    <a class="active" href="#coffee">قهوه</a>
+    <a href="#cold">قهوه‌های سرد</a>
+    <a href="#icecream">آیس‌کریم</a>
+    <a href="#cake">کیک و دسر</a>
+  </nav>
+  <section id="coffee">
+    <h2 class="section-title">قهوه‌های گرم</h2>
+    <article class="menu-item">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=85" alt="اسپرسو">
+      <div class="info"><h3>اسپرسو</h3><p>قهوه غلیظ با عطر و طعم ماندگار</p><div class="price-row"><strong class="price">۲۳۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن اسپرسو" onclick="addItem('اسپرسو')">+</button></div><small class="count" id="count-اسپرسو"></small></div>
+    </article>
+    <article class="menu-item">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=500&q=85" alt="آمریکانو">
+      <div class="info"><h3>آمریکانو</h3><p>اسپرسو با آب داغ، ساده و خوش‌عطر</p><div class="price-row"><strong class="price">۲۸۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن آمریکانو" onclick="addItem('آمریکانو')">+</button></div><small class="count" id="count-آمریکانو"></small></div>
+    </article>
+    <article class="menu-item">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=500&q=85" alt="کاپوچینو">
+      <div class="info"><h3>کاپوچینو</h3><p>اسپرسو، شیر بخار داده‌شده و فوم لطیف</p><div class="price-row"><strong class="price">۳۴۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن کاپوچینو" onclick="addItem('کاپوچینو')">+</button></div><small class="count" id="count-کاپوچینو"></small></div>
+    </article>
+  </section>
+  <section id="cold">
+    <h2 class="section-title">قهوه‌های سرد</h2>
+    <article class="menu-item">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=500&q=85" alt="آیس آمریکانو">
+      <div class="info"><h3>آیس آمریکانو</h3><p>اسپرسو، آب خنک و یخ</p><div class="price-row"><strong class="price">۲۹۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن آیس آمریکانو" onclick="addItem('آیس آمریکانو')">+</button></div><small class="count" id="count-آیس آمریکانو"></small></div>
+    </article>
+  </section>
+  <section id="icecream">
+    <h2 class="section-title">آیس‌کریم</h2>
+    <article class="menu-item">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=85" alt="آیس‌کریم">
+      <div class="info"><h3>آیس‌کریم وانیلی</h3><p>بستنی وانیلی خنک و لطیف</p><div class="price-row"><strong class="price">۱۸۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن آیس‌کریم" onclick="addItem('آیس‌کریم وانیلی')">+</button></div><small class="count" id="count-آیس‌کریم وانیلی"></small></div>
+    </article>
+  </section>
+  <section id="cake"><h2 class="section-title">کیک و دسر</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=85" alt="کیک شکلاتی"><div class="info"><h3>کیک شکلاتی</h3><p>کیک شکلاتی تازه</p><div class="price-row"><strong class="price">۲۲۰٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن کیک شکلاتی" onclick="addItem('کیک شکلاتی')">+</button></div><small class="count" id="count-کیک شکلاتی"></small></div></article></section>
+  <footer class="footer">قیمت‌ها و محصولات این صفحه صرفاً نمونه هستند.<br><strong>تولیدی از گروه پارسا استودیو</strong></footer>
+</main>
+<button class="cart" id="cart" hidden>سبد انتخاب‌ها: ۰</button>
+<script>
+const selected={};let total=0;
+function addItem(name){selected[name]=(selected[name]||0)+1;total++;const el=document.getElementById('count-'+name);if(el)el.textContent='تعداد انتخاب‌شده: '+selected[name];const cart=document.getElementById('cart');cart.hidden=false;cart.textContent='سبد انتخاب‌ها: '+total;}
+</script>
+</body></html>
