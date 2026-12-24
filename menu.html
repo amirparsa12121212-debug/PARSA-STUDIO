@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#292824">
-<title>منوی دیجیتال کافه هامور | PARSA STUDIO</title>
+<title>منوی دیجیتال رستوران هامور | PARSA STUDIO</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -52,54 +52,27 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opac
 </head>
 <body>
 <header class="hero wrap">
-  <div class="wreath"><span class="initial">ک</span></div>
-  <h1>کافه هامور</h1>
-  <p>تجربه لذت‌بخش طعم‌ها</p>
+  <div class="wreath"><span class="initial">ه</span></div>
+  <h1>رستوران هامور</h1>
+  <p>طعم اصیل غذا، تجربه‌ای به‌یادماندنی</p>
   <span class="demo">نمونه نمایشی منوی دیجیتال</span>
 </header>
 <main class="wrap">
   <div class="snow-cap"></div>
   <section class="about">
-    <h2>درباره کافه هامور</h2>
-    <p>برای اطلاعات تماس و موقعیت، این بخش را انتخاب کنید.</p>
+    <h2>درباره رستوران هامور</h2>
+    <p>با ما، طعم غذاهای تازه و خوشمزه را تجربه کنید.</p>
   </section>
-  <nav class="categories" aria-label="دسته‌بندی منو">
-    <a class="active" href="#coffee">قهوه</a>
-    <a href="#cold">قهوه‌های سرد</a>
-    <a href="#icecream">آیس‌کریم</a>
-    <a href="#cake">کیک و دسر</a>
-  </nav>
-  <section id="coffee">
-    <h2 class="section-title">قهوه‌های گرم</h2>
-    <article class="menu-item">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=85" alt="اسپرسو">
-      <div class="info"><h3>اسپرسو</h3><p>قهوه غلیظ با عطر و طعم ماندگار</p><div class="price-row"><strong class="price">۲۳۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن اسپرسو" onclick="addItem('اسپرسو')">+</button></div><small class="count" id="count-اسپرسو"></small></div>
-    </article>
-    <article class="menu-item">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=500&q=85" alt="آمریکانو">
-      <div class="info"><h3>آمریکانو</h3><p>اسپرسو با آب داغ، ساده و خوش‌عطر</p><div class="price-row"><strong class="price">۲۸۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن آمریکانو" onclick="addItem('آمریکانو')">+</button></div><small class="count" id="count-آمریکانو"></small></div>
-    </article>
-    <article class="menu-item">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=500&q=85" alt="کاپوچینو">
-      <div class="info"><h3>کاپوچینو</h3><p>اسپرسو، شیر بخار داده‌شده و فوم لطیف</p><div class="price-row"><strong class="price">۳۴۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن کاپوچینو" onclick="addItem('کاپوچینو')">+</button></div><small class="count" id="count-کاپوچینو"></small></div>
-    </article>
-  </section>
-  <section id="cold">
-    <h2 class="section-title">قهوه‌های سرد</h2>
-    <article class="menu-item">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=500&q=85" alt="آیس آمریکانو">
-      <div class="info"><h3>آیس آمریکانو</h3><p>اسپرسو، آب خنک و یخ</p><div class="price-row"><strong class="price">۲۹۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن آیس آمریکانو" onclick="addItem('آیس آمریکانو')">+</button></div><small class="count" id="count-آیس آمریکانو"></small></div>
-    </article>
-  </section>
-  <section id="icecream">
-    <h2 class="section-title">آیس‌کریم</h2>
-    <article class="menu-item">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=85" alt="آیس‌کریم">
-      <div class="info"><h3>آیس‌کریم وانیلی</h3><p>بستنی وانیلی خنک و لطیف</p><div class="price-row"><strong class="price">۱۸۵٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن آیس‌کریم" onclick="addItem('آیس‌کریم وانیلی')">+</button></div><small class="count" id="count-آیس‌کریم وانیلی"></small></div>
-    </article>
-  </section>
-  <section id="cake"><h2 class="section-title">کیک و دسر</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=85" alt="کیک شکلاتی"><div class="info"><h3>کیک شکلاتی</h3><p>کیک شکلاتی تازه</p><div class="price-row"><strong class="price">۲۲۰٬۰۰۰ تومان</strong><button class="add" aria-label="افزودن کیک شکلاتی" onclick="addItem('کیک شکلاتی')">+</button></div><small class="count" id="count-کیک شکلاتی"></small></div></article></section>
-  <footer class="footer">قیمت‌ها و محصولات این صفحه صرفاً نمونه هستند.<br><strong>تولیدی از گروه پارسا استودیو</strong></footer>
+  <nav class="categories" aria-label="دسته‌بندی منو"><a class="active" href="#irani">غذاهای ایرانی</a><a href="#grill">کباب و گریل</a><a href="#fastfood">فست‌فود</a><a href="#drink">نوشیدنی</a><a href="#dessert">دسر</a></nav>
+  <section id="irani"><h2 class="section-title">غذاهای ایرانی</h2>
+  <article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=85" alt="چلوکباب"><div class="info"><h3>چلوکباب کوبیده</h3><p>دو سیخ کباب تازه، برنج ایرانی و گوجه کبابی</p><div class="price-row"><strong class="price">۴۸۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('چلوکباب کوبیده')">+</button></div><small class="count" id="count-چلوکباب کوبیده"></small></div></article>
+  <article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=500&q=85" alt="زرشک پلو"><div class="info"><h3>زرشک‌پلو با مرغ</h3><p>مرغ زعفرانی با برنج ایرانی و زرشک</p><div class="price-row"><strong class="price">۴۲۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('زرشک‌پلو با مرغ')">+</button></div><small class="count" id="count-زرشک‌پلو با مرغ"></small></div></article>
+  <article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=85" alt="خورشت"><div class="info"><h3>خورشت قیمه</h3><p>خورشت جاافتاده با سیب‌زمینی و برنج</p><div class="price-row"><strong class="price">۳۶۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('خورشت قیمه')">+</button></div><small class="count" id="count-خورشت قیمه"></small></div></article></section>
+  <section id="grill"><h2 class="section-title">کباب و گریل</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=500&q=85" alt="جوجه کباب"><div class="info"><h3>جوجه‌کباب زعفرانی</h3><p>جوجه مزه‌دارشده با زعفران و دورچین</p><div class="price-row"><strong class="price">۴۵۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('جوجه‌کباب زعفرانی')">+</button></div><small class="count" id="count-جوجه‌کباب زعفرانی"></small></div></article></section>
+  <section id="fastfood"><h2 class="section-title">فست‌فود</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=85" alt="برگر"><div class="info"><h3>برگر مخصوص</h3><p>برگر گوشت، پنیر و سس مخصوص</p><div class="price-row"><strong class="price">۳۹۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('برگر مخصوص')">+</button></div><small class="count" id="count-برگر مخصوص"></small></div></article><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=500&q=85" alt="پیتزا"><div class="info"><h3>پیتزا مخصوص</h3><p>پنیر، قارچ، گوشت و سبزیجات</p><div class="price-row"><strong class="price">۵۲۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('پیتزا مخصوص')">+</button></div><small class="count" id="count-پیتزا مخصوص"></small></div></article></section>
+  <section id="drink"><h2 class="section-title">نوشیدنی</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=500&q=85" alt="لیموناد"><div class="info"><h3>لیموناد تازه</h3><p>لیموترش تازه، نعناع و یخ</p><div class="price-row"><strong class="price">۱۲۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('لیموناد تازه')">+</button></div><small class="count" id="count-لیموناد تازه"></small></div></article></section>
+  <section id="dessert"><h2 class="section-title">دسر</h2><article class="menu-item"><img class="product-photo" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=85" alt="کیک شکلاتی"><div class="info"><h3>کیک شکلاتی</h3><p>دسر شکلاتی تازه و خوش‌طعم</p><div class="price-row"><strong class="price">۱۸۰٬۰۰۰ تومان</strong><button class="add" onclick="addItem('کیک شکلاتی')">+</button></div><small class="count" id="count-کیک شکلاتی"></small></div></article></section>
+  <footer class="footer">نام غذاها و قیمت‌های این صفحه صرفاً نمونه نمایشی هستند.<br><strong>تولیدی از گروه پارسا استودیو</strong></footer>
 </main>
 <button class="cart" id="cart" hidden>سبد انتخاب‌ها: ۰</button>
 <script>
